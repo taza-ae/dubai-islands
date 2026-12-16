@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai's man-made islands, rising from the sea: Taza</title>
+<meta name="description" content="Watch Dubai's man-made islands rise from the sea, year by year from 1984, and compare every island's measured land with its stated area. Open data by Taza.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-islands/">
+<style>
+:root{--ink:#0c213c;--sea:#0e2e54;--mint:#7fd6c2;--sand:#f3e7c8;--muted:#a9c3d6}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:#fff;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:8px 0 6px}
+.lead{color:var(--muted);margin:0 0 18px}
+.kicker{color:var(--mint);font-weight:700;letter-spacing:.06em;font-size:13px}
+.stage{background:var(--sea);border-radius:14px;padding:12px;display:grid;gap:10px}
+.stage img{width:100%;height:auto;border-radius:8px;display:block}
+.controls{display:flex;gap:12px;align-items:center}
+button{background:var(--mint);color:var(--ink);border:0;border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px;cursor:pointer}
+input[type=range]{flex:1;accent-color:var(--mint)}
+.year{font-weight:800;font-size:22px;min-width:56px;text-align:right}
+h2{margin:34px 0 8px;font-size:22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid #22406a;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td.num{text-align:right;white-space:nowrap}
+tr{cursor:pointer}tr:hover td{background:#123460}
+.ar{direction:rtl;unicode-bidi:isolate;color:var(--muted)}
+.card{background:var(--sea);border-radius:12px;padding:14px;margin-top:12px;display:none}
+.card.on{display:block}
+a{color:var(--mint)}
+footer{color:var(--muted);font-size:13px;margin-top:36px}
+@media (max-width:640px){.hide-s{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker">TAZA · OPEN GEODATA</div>
+<h1>Dubai's man-made islands, rising from the sea</h1>
+<p class="lead">Every year since 1984, from Landsat satellite pictures. New land is lit in the colour of the year it became dry; white is the land added that year.</p>
+<div class="stage">
+  <img id="frame" alt="Map of Dubai's coast in the chosen year, with land added since 1984 coloured by year" width="760" height="880">
+  <div class="controls">
+    <button id="play" aria-label="Play or pause">Play</button>
+    <input id="slider" type="range" min="0" value="0" aria-label="Year">
+    <div class="year" id="year"></div>
+  </div>
+</div>
+
+<h2>Every island and reclaimed area</h2>
+<p class="lead">Measured land is what Sentinel-2 saw dry in 2026, at 10 m pixels, with an edge error of half a pixel along the whole shore. Tap a row for the story behind the numbers.</p>
+<table id="t"><thead><tr><th>Island</th><th class="num">First seen</th><th class="num">Measured km²</th><th class="num hide-s">Stated</th></tr></thead><tbody></tbody></table>
+<div class="card" id="card"></div>
+
+<h2>All at one scale</h2>
+<img src="one-scale.png" alt="Outlines of all of Dubai's man-made islands and reclaimed areas drawn at the same scale, largest first" style="width:100%;height:auto;border-radius:10px">
+
+<footer>
+Data, method and outlines: <a href="https://github.com/taza-ae/dubai-islands">github.com/taza-ae/dubai-islands</a> (CC BY 4.0).<br>
+Source: Taza (<a href="https://taza.ae/">https://taza.ae</a>), dubai-islands. Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus Sentinel data.<br>
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+</footer>
+</main>
+<script>
+const DATA=/*DATA*/, YEARS=/*YEARS*/;
+const img=document.getElementById('frame'), s=document.getElementById('slider'), yl=document.getElementById('year'), pb=document.getElementById('play');
+s.max=YEARS.length-1; let i=0, timer=null;
+YEARS.forEach(y=>{const p=new Image();p.src='frames/'+y+'.png'});
+function show(k){i=k;s.value=k;img.src='frames/'+YEARS[k]+'.png';yl.textContent=YEARS[k]}
+s.oninput=()=>{stop();show(+s.value)};
+function stop(){clearInterval(timer);timer=null;pb.textContent='Play'}
+pb.onclick=()=>{if(timer){stop();return}pb.textContent='Pause';if(i>=YEARS.length-1)show(0);timer=setInterval(()=>{if(i>=YEARS.length-1){stop();return}show(i+1)},420)};
+show(YEARS.length-1);
+const tb=document.querySelector('#t tbody'), card=document.getElementById('card');
+const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+DATA.forEach(d=>{const tr=document.createElement('tr');
+ tr.innerHTML=`<td>${esc(d.name_en)}${d.name_ar?` <span class="ar">${esc(d.name_ar)}</span>`:''}</td><td class="num">${esc(d.first_year_seen)}</td><td class="num">${+d.area_error_km2>=+d.area_km2?'too small':(+d.area_km2).toFixed(2)+' ± '+(+d.area_error_km2).toFixed(2)}</td><td class="num hide-s">${esc(d.area_official.replace(/ \(.*?\)/g,''))||'–'}</td>`;
+ tr.onclick=()=>{card.className='card on';card.innerHTML=`<b>${esc(d.name_en)}</b><br>${d.former_names?'Earlier names: '+esc(d.former_names)+'<br>':''}Status: ${esc(d.status)}<br>Reclamation began (as reported): ${esc(d.reclamation_start_reported||'not found')}<br>First seen dry from space: ${esc(d.first_year_seen)}; mostly there by ${esc(d.mostly_there_year)}<br>Measured: ${d.area_km2} km² (Sentinel-2), ${d.area_landsat_km2} km² (Landsat); outer footprint with water ${d.footprint_km2} km²<br>Stated: ${esc(d.area_official||'no figure found')}<br><i>${esc(d.why_different)}</i>${d.taza_page?`<br><a href="${d.taza_page}">Homes on ${esc(d.name_en)} on the Taza map</a>`:''}`;card.scrollIntoView({behavior:'smooth',block:'nearest'})};
+ tb.appendChild(tr)});
+</script>
+</body>
+</html>

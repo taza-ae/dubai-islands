@@ -1,0 +1,7 @@
+work/
+cache/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.pyc
+.github/build/

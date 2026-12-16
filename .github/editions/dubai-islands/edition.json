@@ -1,0 +1,27 @@
+{
+  "name": "dubai-islands",
+  "github": "taza-ae/dubai-islands",
+  "doi": "",
+  "title": "Dubai Islands: Every Reclaimed Island Measured",
+  "subtitle": "Dubai's man-made islands: when each rose, how big it is, names and outlines",
+  "pretty_name": "Dubai islands, measured from space",
+  "licence": {
+    "hf": {"license": "cc-by-4.0"},
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": ["data/islands.csv", "data/counts.csv", "data/rise.csv", "data/sources.csv", "data/not_measured.csv", "data/outlines-2026.geojson", "data/COLUMNS.md", "METHOD.md", "FACTS.md", "GAPS.md", "LICENSE.md", "NOTICE", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
+  "hf_images": ["img/rising.gif", "img/one-scale.png"],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["dubai", "uae", "islands", "land-reclamation", "palm-jumeirah", "remote-sensing", "landsat", "sentinel-2", "geojson", "geospatial", "open-data", "tabular"],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {"config_name": "islands", "data_files": "data/islands.csv", "default": true},
+    {"config_name": "counts", "data_files": "data/counts.csv"},
+    {"config_name": "rise", "data_files": "data/rise.csv"},
+    {"config_name": "sources", "data_files": "data/sources.csv"}
+  ],
+  "kaggle_keywords": ["geography", "earth and nature", "geospatial analysis", "asia", "tabular"],
+  "notebook_title": "Dubai islands: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-islands"
+}

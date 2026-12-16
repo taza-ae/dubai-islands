@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai's man-made islands, rising from the sea: Taza</title>
+<meta name="description" content="Watch Dubai's man-made islands rise from the sea, year by year from 1984, and compare every island's measured land with its stated area. Open data by Taza.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-islands/">
+<style>
+:root{--ink:#0c213c;--sea:#0e2e54;--mint:#7fd6c2;--sand:#f3e7c8;--muted:#a9c3d6}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:#fff;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:8px 0 6px}
+.lead{color:var(--muted);margin:0 0 18px}
+.kicker{color:var(--mint);font-weight:700;letter-spacing:.06em;font-size:13px}
+.stage{background:var(--sea);border-radius:14px;padding:12px;display:grid;gap:10px}
+.stage img{width:100%;height:auto;border-radius:8px;display:block}
+.controls{display:flex;gap:12px;align-items:center}
+button{background:var(--mint);color:var(--ink);border:0;border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px;cursor:pointer}
+input[type=range]{flex:1;accent-color:var(--mint)}
+.year{font-weight:800;font-size:22px;min-width:56px;text-align:right}
+h2{margin:34px 0 8px;font-size:22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid #22406a;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td.num{text-align:right;white-space:nowrap}
+tr{cursor:pointer}tr:hover td{background:#123460}
+.ar{direction:rtl;unicode-bidi:isolate;color:var(--muted)}
+.card{background:var(--sea);border-radius:12px;padding:14px;margin-top:12px;display:none}
+.card.on{display:block}
+a{color:var(--mint)}
+footer{color:var(--muted);font-size:13px;margin-top:36px}
+@media (max-width:640px){.hide-s{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker">TAZA · OPEN GEODATA</div>
+<h1>Dubai's man-made islands, rising from the sea</h1>
+<p class="lead">Every year since 1984, from Landsat satellite pictures. New land is lit in the colour of the year it became dry; white is the land added that year.</p>
+<div class="stage">
+  <img id="frame" alt="Map of Dubai's coast in the chosen year, with land added since 1984 coloured by year" width="760" height="880">
+  <div class="controls">
+    <button id="play" aria-label="Play or pause">Play</button>
+    <input id="slider" type="range" min="0" value="0" aria-label="Year">
+    <div class="year" id="year"></div>
+  </div>
+</div>
+
+<h2>Every island and reclaimed area</h2>
+<p class="lead">Measured land is what Sentinel-2 saw dry in 2026, at 10 m pixels, with an edge error of half a pixel along the whole shore. Tap a row for the story behind the numbers.</p>
+<table id="t"><thead><tr><th>Island</th><th class="num">First seen</th><th class="num">Measured km²</th><th class="num hide-s">Stated</th></tr></thead><tbody></tbody></table>
+<div class="card" id="card"></div>
+
+<h2>All at one scale</h2>
+<img src="one-scale.png" alt="Outlines of all of Dubai's man-made islands and reclaimed areas drawn at the same scale, largest first" style="width:100%;height:auto;border-radius:10px">
+
+<footer>
+Data, method and outlines: <a href="https://github.com/taza-ae/dubai-islands">github.com/taza-ae/dubai-islands</a> (CC BY 4.0).<br>
+Source: Taza (<a href="https://taza.ae/">https://taza.ae</a>), dubai-islands. Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus Sentinel data.<br>
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+</footer>
+</main>
+<script>
+const DATA=[{"id": "palm-jumeirah", "name_en": "Palm Jumeirah", "name_ar": "نخلة جميرا", "former_names": "", "status": "Reclaimed, built on and lived in", "first_year_seen": "2003", "mostly_there_year": "2006", "reclamation_start_reported": "2001", "area_km2": "7.79", "area_error_km2": "0.57", "area_landsat_km2": "9.28", "footprint_km2": "19.3", "area_official": "560 hectares (Nakheel); 700 hectares (Royal IHC)", "why_different": "We count every dry pixel: beaches, the rock of the crescent breakwater and the trunk bridge. Nakheel's 560 ha is land area; Royal IHC's 700 ha is new land reclaimed. With the water inside the crescent the footprint is about 19 km².", "taza_page": "https://taza.ae/dubai/palm-jumeirah/"}, {"id": "palm-jebel-ali", "name_en": "Palm Jebel Ali", "name_ar": "نخلة جبل علي", "former_names": "", "status": "Reclaimed in 2002-2008; work paused in 2009; relaunched in 2023 and being reshaped", "first_year_seen": "2004", "mostly_there_year": "2016", "reclamation_start_reported": "2002", "area_km2": "16.67", "area_error_km2": "0.87", "area_landsat_km2": "17.32", "footprint_km2": "43.8", "area_official": "13.4 km2 (Nakheel)", "why_different": "13.4 km² is the 2023 relaunch figure. Since 2024 sand is being moved to reshape it, and our yearly picture includes the sand placed for that work. With the water inside the crescent the footprint is about 44 km².", "taza_page": "https://taza.ae/dubai/palm-jebel-ali/"}, {"id": "the-world", "name_en": "The World", "name_ar": "جزر العالم", "former_names": "", "status": "Reclaimed; most islands not built on", "first_year_seen": "2005", "mostly_there_year": "2009", "reclamation_start_reported": "2004 (dredging getting underway by Nov 2004)", "area_km2": "6.87", "area_error_km2": "1.12", "area_landsat_km2": "9.18", "footprint_km2": "47.2", "area_official": "more than 5,000 hectares (The Guardian)", "why_different": "The press figure of more than 5,000 ha is close to the whole site with the water between the islands (about 47 km² inside our outline's hull). Dry land is about 6.9 km².", "taza_page": "https://taza.ae/dubai/the-world/"}, {"id": "dubai-islands", "name_en": "Dubai Islands", "name_ar": "جزر دبي", "former_names": "Palm Deira (2004); Deira Islands (2013); Dubai Islands since 22 August 2022", "status": "Partly reclaimed and being built on", "first_year_seen": "2006", "mostly_there_year": "2009", "reclamation_start_reported": "2005", "area_km2": "15.35", "area_error_km2": "0.41", "area_landsat_km2": "15.58", "footprint_km2": "28.8", "area_official": "18.6 km2 (Nakheel); 17 km2 (Gulf News)", "why_different": "17 km² (2022) and 18.6 km² (2026) are plan figures for the finished islands; some of the plan is not yet above water. Our outline also holds older Deira waterfront work that is joined to the new land.", "taza_page": "https://taza.ae/dubai/dubai-islands/"}, {"id": "bluewaters", "name_en": "Bluewaters Island", "name_ar": "جزيرة بلوواترز", "former_names": "", "status": "Built on and open", "first_year_seen": "2014", "mostly_there_year": "2014", "reclamation_start_reported": "April 2013 (planned)", "area_km2": "0.4", "area_error_km2": "0.04", "area_landsat_km2": "0.5", "footprint_km2": "0.6", "area_official": "", "why_different": "No official land figure found. Our outline includes the beach and the bridge landing.", "taza_page": "https://taza.ae/dubai/bluewaters-island/"}, {"id": "dubai-harbour", "name_en": "Dubai Harbour and Emaar Beachfront", "name_ar": "", "former_names": "", "status": "Reclaimed; being built on", "first_year_seen": "2004", "mostly_there_year": "2019", "reclamation_start_reported": "", "area_km2": "1.09", "area_error_km2": "0.11", "area_landsat_km2": "1.44", "footprint_km2": "2.7", "area_official": "60 ha (Van Oord)", "why_different": "Van Oord's 60 ha is its own reclamation contract. Our outline also holds Emaar Beachfront and land added in other phases.", "taza_page": "https://taza.ae/dubai/dubai-harbour/"}, {"id": "jumeirah-bay", "name_en": "Jumeirah Bay Island", "name_ar": "جزيرة جميرا باي", "former_names": "", "status": "Built on and lived in", "first_year_seen": "2009", "mostly_there_year": "2014", "reclamation_start_reported": "", "area_km2": "0.82", "area_error_km2": "0.06", "area_landsat_km2": "0.98", "footprint_km2": "3.2", "area_official": "over 6.3 million sq ft (Propsearch.ae)", "why_different": "The only figure found is a property portal's 6.3 million sq ft (0.59 km²). Our outline includes the beaches and the bridge landing.", "taza_page": "https://taza.ae/dubai/jumeira-bay/"}, {"id": "pearl-jumeirah", "name_en": "Pearl Jumeirah", "name_ar": "بيرل جميرا", "former_names": "East Bay (part of the Jumeirah Gardens plan, 2008)", "status": "Reclaimed; being built on", "first_year_seen": "2005", "mostly_there_year": "2024", "reclamation_start_reported": "2008 (Jumeirah Gardens unveiled at Cityscape)", "area_km2": "0.68", "area_error_km2": "0.07", "area_landsat_km2": "0.8", "footprint_km2": "1.7", "area_official": "8300000 sq ft (Meraas); 929000 m2 (The National)", "why_different": "Meraas gives 8.3 million sq ft (0.77 km²); a 2010 press report gave 929,000 m². The plan was redrawn after 2009.", "taza_page": "https://taza.ae/dubai/pearl-jumeira/"}, {"id": "la-mer", "name_en": "La Mer", "name_ar": "", "former_names": "", "status": "Built on and open", "first_year_seen": "2016", "mostly_there_year": "2026", "reclamation_start_reported": "Q4 2014 (planned construction start)", "area_km2": "0.77", "area_error_km2": "0.05", "area_landsat_km2": "0.87", "footprint_km2": "1.6", "area_official": "13400000 sq ft (Middle East Construction News)", "why_different": "The 13.4 million sq ft project figure mixes old beach and new land; we count only land that was sea in 1984. A new piece appeared in 2026.", "taza_page": "https://taza.ae/dubai/la-mer/"}, {"id": "port-de-la-mer", "name_en": "Port de La Mer", "name_ar": "بورت دو لا مير", "former_names": "", "status": "Built on", "first_year_seen": "2010", "mostly_there_year": "2017", "reclamation_start_reported": "", "area_km2": "1.02", "area_error_km2": "0.06", "area_landsat_km2": "1.17", "footprint_km2": "1.4", "area_official": "", "why_different": "No official land figure found.", "taza_page": ""}, {"id": "burj-al-arab", "name_en": "Burj Al Arab's island", "name_ar": "", "former_names": "", "status": "Built on; extended in 2016", "first_year_seen": "1995", "mostly_there_year": "2013", "reclamation_start_reported": "1994", "area_km2": "0.01", "area_error_km2": "0.01", "area_landsat_km2": "0.03", "footprint_km2": "0.0", "area_official": "", "why_different": "Too small and too built over for this method: the tower, its shadow and the 2016 deck read as sea in most pictures, so 0.01 km² is far below the island's real size. Use the years, not the area. No official land figure found.", "taza_page": ""}, {"id": "marsa-al-arab", "name_en": "Marsa Al Arab", "name_ar": "مرسى العرب", "former_names": "", "status": "Built on and open", "first_year_seen": "2008", "mostly_there_year": "2020", "reclamation_start_reported": "June 2017 (planned groundbreaking)", "area_km2": "0.21", "area_error_km2": "0.03", "area_landsat_km2": "0.28", "footprint_km2": "0.5", "area_official": "4000000 sq ft (Dubai Holding)", "why_different": "4 million sq ft (0.37 km²) is the whole project, land and buildings. Our outline is the new land north of Burj Al Arab, including widened beach.", "taza_page": ""}, {"id": "naia-island", "name_en": "Naïa Island", "name_ar": "", "former_names": "", "status": "Being reclaimed", "first_year_seen": "2026", "mostly_there_year": "2026", "reclamation_start_reported": "2025-08 (contract awarded; reclamation begins)", "area_km2": "1.08", "area_error_km2": "0.1", "area_landsat_km2": "1.39", "footprint_km2": "4.1", "area_official": "approximately 13 hectares (Van Oord)", "why_different": "13 ha is the planned island. In 2026 the works area with sand and rock placed for building it is far larger, and our figure is an average over a year of work. Not final.", "taza_page": ""}, {"id": "unnamed-offshore-north", "name_en": "Unnamed sand island north-west of Dubai Islands", "name_ar": "", "former_names": "", "status": "Bare sand; no source found that names it", "first_year_seen": "2007", "mostly_there_year": "2009", "reclamation_start_reported": "", "area_km2": "0.67", "area_error_km2": "0.03", "area_landsat_km2": "0.71", "footprint_km2": "0.9", "area_official": "", "why_different": "No source names it. It has been bare sand since 2007.", "taza_page": ""}, {"id": "port-rashid-maritime-city", "name_en": "Port Rashid and Dubai Maritime City", "name_ar": "مدينة دبي الملاحية", "former_names": "", "status": "Port Rashid built before 1984; Maritime City reclaimed later", "first_year_seen": "2005", "mostly_there_year": "2007", "reclamation_start_reported": "", "area_km2": "2.71", "area_error_km2": "0.11", "area_landsat_km2": "2.93", "footprint_km2": "8.4", "area_official": "249 ha (Dubai Maritime City (DP World))", "why_different": "249 ha is Dubai Maritime City as stated by its operator. Our outline is land added since 1984 around Port Rashid, mostly Maritime City; the port itself is older than our first picture.", "taza_page": "https://taza.ae/dubai/dubai-maritime-city/"}, {"id": "jebel-ali-port", "name_en": "Jebel Ali Port", "name_ar": "", "former_names": "", "status": "Port; built 1976-1979 and extended since", "first_year_seen": "2007", "mostly_there_year": "2016", "reclamation_start_reported": "1976–1979", "area_km2": "4.41", "area_error_km2": "0.25", "area_landsat_km2": "4.64", "footprint_km2": "23.9", "area_official": "", "why_different": "Only land added since 1984 is measured: the terminal island and later extensions. The first port of 1976-1979 was already there in 1984.", "taza_page": ""}], YEARS=[1984, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+const img=document.getElementById('frame'), s=document.getElementById('slider'), yl=document.getElementById('year'), pb=document.getElementById('play');
+s.max=YEARS.length-1; let i=0, timer=null;
+YEARS.forEach(y=>{const p=new Image();p.src='frames/'+y+'.png'});
+function show(k){i=k;s.value=k;img.src='frames/'+YEARS[k]+'.png';yl.textContent=YEARS[k]}
+s.oninput=()=>{stop();show(+s.value)};
+function stop(){clearInterval(timer);timer=null;pb.textContent='Play'}
+pb.onclick=()=>{if(timer){stop();return}pb.textContent='Pause';if(i>=YEARS.length-1)show(0);timer=setInterval(()=>{if(i>=YEARS.length-1){stop();return}show(i+1)},420)};
+show(YEARS.length-1);
+const tb=document.querySelector('#t tbody'), card=document.getElementById('card');
+const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+DATA.forEach(d=>{const tr=document.createElement('tr');
+ tr.innerHTML=`<td>${esc(d.name_en)}${d.name_ar?` <span class="ar">${esc(d.name_ar)}</span>`:''}</td><td class="num">${esc(d.first_year_seen)}</td><td class="num">${+d.area_error_km2>=+d.area_km2?'too small':(+d.area_km2).toFixed(2)+' ± '+(+d.area_error_km2).toFixed(2)}</td><td class="num hide-s">${esc(d.area_official.replace(/ \(.*?\)/g,''))||'–'}</td>`;
+ tr.onclick=()=>{card.className='card on';card.innerHTML=`<b>${esc(d.name_en)}</b><br>${d.former_names?'Earlier names: '+esc(d.former_names)+'<br>':''}Status: ${esc(d.status)}<br>Reclamation began (as reported): ${esc(d.reclamation_start_reported||'not found')}<br>First seen dry from space: ${esc(d.first_year_seen)}; mostly there by ${esc(d.mostly_there_year)}<br>Measured: ${d.area_km2} km² (Sentinel-2), ${d.area_landsat_km2} km² (Landsat); outer footprint with water ${d.footprint_km2} km²<br>Stated: ${esc(d.area_official||'no figure found')}<br><i>${esc(d.why_different)}</i>${d.taza_page?`<br><a href="${d.taza_page}">Homes on ${esc(d.name_en)} on the Taza map</a>`:''}`;card.scrollIntoView({behavior:'smooth',block:'nearest'})};
+ tb.appendChild(tr)});
+</script>
+</body>
+</html>

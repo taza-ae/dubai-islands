@@ -1,0 +1,18 @@
+WHY = {
+ 'palm-jumeirah': "We count every dry pixel: beaches, the rock of the crescent breakwater and the trunk bridge. Nakheel's 560 ha is land area; Royal IHC's 700 ha is new land reclaimed. With the water inside the crescent the footprint is about 19 km².",
+ 'palm-jebel-ali': "13.4 km² is the 2023 relaunch figure. Since 2024 sand is being moved to reshape it, and our yearly picture includes the sand placed for that work. With the water inside the crescent the footprint is about 44 km².",
+ 'the-world': "The press figure of more than 5,000 ha is close to the whole site with the water between the islands (about 47 km² inside our outline's hull). Dry land is about 6.9 km².",
+ 'dubai-islands': "17 km² (2022) and 18.6 km² (2026) are plan figures for the finished islands; some of the plan is not yet above water. Our outline also holds older Deira waterfront work that is joined to the new land.",
+ 'bluewaters': "No official land figure found. Our outline includes the beach and the bridge landing.",
+ 'dubai-harbour': "Van Oord's 60 ha is its own reclamation contract. Our outline also holds Emaar Beachfront and land added in other phases.",
+ 'jumeirah-bay': "The only figure found is a property portal's 6.3 million sq ft (0.59 km²). Our outline includes the beaches and the bridge landing.",
+ 'pearl-jumeirah': "Meraas gives 8.3 million sq ft (0.77 km²); a 2010 press report gave 929,000 m². The plan was redrawn after 2009.",
+ 'la-mer': "The 13.4 million sq ft project figure mixes old beach and new land; we count only land that was sea in 1984. A new piece appeared in 2026.",
+ 'port-de-la-mer': "No official land figure found.",
+ 'burj-al-arab': "Too small and too built over for this method: the tower, its shadow and the 2016 deck read as sea in most pictures, so 0.01 km² is far below the island's real size. Use the years, not the area. No official land figure found.",
+ 'marsa-al-arab': "4 million sq ft (0.37 km²) is the whole project, land and buildings. Our outline is the new land north of Burj Al Arab, including widened beach.",
+ 'naia-island': "13 ha is the planned island. In 2026 the works area with sand and rock placed for building it is far larger, and our figure is an average over a year of work. Not final.",
+ 'unnamed-offshore-north': "No source names it. It has been bare sand since 2007.",
+ 'port-rashid-maritime-city': "249 ha is Dubai Maritime City as stated by its operator. Our outline is land added since 1984 around Port Rashid, mostly Maritime City; the port itself is older than our first picture.",
+ 'jebel-ali-port': "Only land added since 1984 is measured: the terminal island and later extensions. The first port of 1976-1979 was already there in 1984.",
+}

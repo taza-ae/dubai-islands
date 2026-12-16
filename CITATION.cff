@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-islands. Landsat imagery courtesy of the U.S. Geological Survey; contains modified Copernicus Sentinel data (2017-2026). If you use these tables, outlines or pictures in an app, website, article or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai islands: every reclaimed island and shore of Dubai, when it rose, how big it is, its names and its outline"
+abstract: >-
+  Every man-made island and reclaimed shore of Dubai as open data: Palm Jumeirah, Palm Jebel Ali, The World, Dubai
+  Islands (formerly Deira Islands), Bluewaters, Jumeirah Bay Island, Pearl Jumeirah, La Mer, Port de La Mer, Dubai
+  Harbour, Burj Al Arab's island, Marsa Al Arab, Naia Island, Port Rashid and Dubai Maritime City, Jebel Ali Port and
+  an unnamed sand island. For each: English and Arabic names, former names, status, the first year it is seen from
+  space, reported start and completion dates with sources, its dry land measured from Sentinel-2 (10 m) and Landsat
+  (30 m) with an error range, the stated area with its source and why the two differ, and its 2026 outline as GeoJSON.
+  Island counts are given under two definitions and three size limits.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-islands"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - UAE
+  - artificial islands
+  - land reclamation
+  - Palm Jumeirah
+  - Palm Jebel Ali
+  - The World islands
+  - Dubai Islands
+  - Deira Islands
+  - Landsat
+  - Sentinel-2
+  - GeoJSON
+  - remote sensing
+  - open data

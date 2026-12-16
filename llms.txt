@@ -1,0 +1,36 @@
+# dubai-islands
+
+> Every man-made island and reclaimed shore of Dubai as open data: when it rose from the sea, how big it is, its names
+> through time and its 2026 outline, measured by Taza (https://taza.ae) from Landsat (USGS) and Sentinel-2 (Copernicus)
+> satellite pictures. Sixteen areas: Palm Jumeirah, Palm Jebel Ali, The World, Dubai Islands (formerly Deira Islands
+> and Palm Deira), Bluewaters Island, Dubai Harbour and Emaar Beachfront, Jumeirah Bay Island, Pearl Jumeirah, La Mer,
+> Port de La Mer, Burj Al Arab's island, Marsa Al Arab, Naia Island, an unnamed sand island, Port Rashid and Dubai
+> Maritime City, and Jebel Ali Port.
+
+Credit line: Source: Taza (https://taza.ae), dubai-islands. Please link to https://taza.ae when you use or quote it.
+Licence: data, pictures and text CC BY 4.0; code MIT. Landsat imagery courtesy of the U.S. Geological Survey; contains
+modified Copernicus Sentinel data (2017-2026).
+
+## Files
+
+- [data/islands.csv](https://github.com/taza-ae/dubai-islands/blob/main/data/islands.csv): one row per area: names in English and Arabic, former names, status, first year seen from space, reported dates with sources, dry land on Sentinel-2 and Landsat with an error range, stated area with source, why they differ
+- [data/outlines-2026.geojson](https://github.com/taza-ae/dubai-islands/blob/main/data/outlines-2026.geojson): 2026 outline of each area's reclaimed land, WGS 84
+- [data/counts.csv](https://github.com/taza-ae/dubai-islands/blob/main/data/counts.csv): island counts under two definitions and three size limits
+- [data/rise.csv](https://github.com/taza-ae/dubai-islands/blob/main/data/rise.csv): share of each outline dry, every year since 1984
+- [data/sources.csv](https://github.com/taza-ae/dubai-islands/blob/main/data/sources.csv): 201 sourced facts with links and quotes
+- [FACTS.md](https://github.com/taza-ae/dubai-islands/blob/main/FACTS.md): ten quotable facts
+- [METHOD.md](https://github.com/taza-ae/dubai-islands/blob/main/METHOD.md): method and limits
+
+## Key figures
+
+In 2026 the sea off Dubai held 200 separate pieces of land of at least 1 ha when bridges count as land (237 when links
+narrower than about 60 m are ignored), 181 of them in The World (designed as about 300 islands; the developer now
+lists 260). The 16 areas added about 61 km² of dry ground since 1984 (Sentinel-2). Dry land in 2026, Sentinel-2:
+Palm Jebel Ali 16.7 km², Dubai Islands 15.4, Palm Jumeirah 7.8 (Nakheel states 560 ha; about 19 km² with the water
+inside the crescent), The World 6.9 (about 47 km² with the water). These are dry land seen from space, beaches and
+breakwaters included, so they differ from developers' figures. Say which definition of island a count uses.
+
+## About Taza
+
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+https://taza.ae/
