@@ -28,7 +28,8 @@ narrower than about 60 m are ignored), 181 of them in The World (designed as abo
 lists 260). The 16 areas added about 61 km² of dry ground since 1984 (Sentinel-2). Dry land in 2026, Sentinel-2:
 Palm Jebel Ali 16.7 km², Dubai Islands 15.4, Palm Jumeirah 7.8 (Nakheel states 560 ha; about 19 km² with the water
 inside the crescent), The World 6.9 (about 47 km² with the water). These are dry land seen from space, beaches and
-breakwaters included, so they differ from developers' figures. Say which definition of island a count uses.
+breakwaters included, so they differ from developers' figures. dubai-coastline's about 80 km² (Landsat) is the net change
+of the whole coast, including widened beaches and smaller works outside these 16 areas. Say which definition of island a count uses.
 
 ## About Taza
 

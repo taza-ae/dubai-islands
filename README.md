@@ -49,6 +49,13 @@ dry for three years. Our areas count every dry pixel (beaches, breakwater rock, 
 developers' land figures; each row of [`data/islands.csv`](data/islands.csv) says why in `why_different`. Palm
 Jumeirah with the water inside its crescent covers about 19 km², The World about 47 km².
 
+**Why dubai-coastline says about 80 km².** Its figure is the whole coast on Landsat, net: all new land from the Abu
+Dhabi border to Sharjah's, minus about 3 km² that became water (mostly the Dubai Water Canal). Of the about 83 km²
+gained, about 66 km² is inside the 16 outlines here; about 14 km² lies outside them (beaches widened along the old shore and
+smaller works this table does not name, the largest near the Abu Dhabi border and on the Deira shore), and about 3 km²
+is beach and scraps inside the project zones that our outlines leave out. On Sentinel-2 the same split is 68 km² net,
+61 km² in the outlines.
+
 <p align="center">
   <img src="img/one-scale.png" alt="All sixteen reclaimed areas of Dubai drawn side by side at one scale, from Palm Jebel Ali down to Bluewaters, with a 5 km scale bar." width="100%">
 </p>
