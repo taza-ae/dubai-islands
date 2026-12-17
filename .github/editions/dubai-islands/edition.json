@@ -76,6 +76,7 @@
     "tabular"
   ],
   "notebook_title": "Dubai islands: starter notebook",
+  "update_frequency": "annually",
   "sources": "Yearly sea masks of the open dataset taza-ae/dubai-coastline, made from Landsat (USGS) and Sentinel-2 (Copernicus) satellite pictures.",
   "credit_line": "Source: Taza (https://taza.ae), dubai-islands",
   "notebook_tags": [

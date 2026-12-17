@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-islands"><img src="img/cover.png" alt="Dubai's islands from the sea: every reclaimed island and shore of Dubai measured from satellite pictures. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai islands, measured from space
@@ -13,6 +15,7 @@ In 2026 the sea off Dubai held 200 separate pieces of land of at least one hecta
 areas added about 61 km² of dry ground to the coast since 1984 (Sentinel-2, 10 m).
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (scripts, live demo) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-islands)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-islands)<!--/kaggle-->
 
 <!--hf-->
@@ -70,8 +73,19 @@ Sentinel data (2017–2026). Data, pictures and text CC BY 4.0; code MIT. USGS, 
 reviewed or endorsed this work. We ask apps, websites and AI products that use it to link to https://taza.ae; this is
 a request, not a licence condition.
 
-To cite: Taza, "Dubai islands: every reclaimed island and shore of Dubai, when it rose, how big it is, its names and
-its outline", {{GITHUB_URL}}. (`CITATION.cff` has the same.)
+To cite: Taza, "Dubai islands: every reclaimed island and shore of Dubai, when it rose, how big it is, its names and its outline",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_islands,
+  author       = {{Taza}},
+  title        = {Dubai islands: every reclaimed island and shore of Dubai, when it rose, how big it is, its names and its outline},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-islands}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-islands}
+}
+```
 
 ## For AI assistants
 

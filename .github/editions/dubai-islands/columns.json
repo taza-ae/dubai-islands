@@ -1,0 +1,47 @@
+{
+ "islands.csv": {
+  "description": "One row per island or reclaimed area: names, dates, measured and stated area, sources"
+ },
+ "counts.csv": {
+  "description": "How many islands Dubai has, under two definitions and three size limits"
+ },
+ "rise.csv": {
+  "description": "Share of each area's 2026 outline that was dry, every year since 1984"
+ },
+ "sources.csv": {
+  "description": "Every sourced fact with its publisher, link, short quote and the date checked"
+ },
+ "not_measured.csv": {
+  "description": "Projects that are not in the table, and why"
+ },
+ "outlines-2026.geojson": {
+  "description": "Outline of each area in 2026, WGS 84"
+ },
+ "COLUMNS.md": {
+  "description": "Every column of every file"
+ },
+ "METHOD.md": {
+  "description": "How the areas and dates are measured from satellite pictures, and the limits"
+ },
+ "FACTS.md": {
+  "description": "Short facts ready to quote, each with its source"
+ },
+ "GAPS.md": {
+  "description": "What is missing, and why"
+ },
+ "LICENSE.md": {
+  "description": "Licence of the data, and the terms of the sources"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each release"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ },
+ "llms.txt": {
+  "description": "Short summary for language models"
+ }
+}
