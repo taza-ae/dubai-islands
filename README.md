@@ -150,8 +150,8 @@ the water between the islands.
 
 ## Also on
 
-Hugging Face and Kaggle editions are prepared in [`.github/editions/`](.github/editions/) and are synced from each
-release.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-islands) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-islands)
 
 ## Figures for encyclopaedias
 
@@ -171,7 +171,7 @@ credits below:
   title        = {Dubai islands: every reclaimed island and shore of Dubai, when it rose, how big it is, its names and its outline},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-islands}},
-  note         = {Version 1.0.0. Landsat imagery courtesy of the U.S. Geological Survey; contains modified Copernicus Sentinel data 2017-2026}
+  note         = {Version 1.0.1. Landsat imagery courtesy of the U.S. Geological Survey; contains modified Copernicus Sentinel data 2017-2026}
 }
 ```
 

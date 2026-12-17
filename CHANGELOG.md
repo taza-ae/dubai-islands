@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1
+
+- First release archived on Zenodo, with a DOI. No change in the data.
+
 ## v1.0.0
 
 First release.
