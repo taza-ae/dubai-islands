@@ -216,13 +216,15 @@ reviewed or endorsed this work. Developers are named only as public history.
 
 ## More open data from Taza
 
-- [dubai-coastline](https://github.com/taza-ae/dubai-coastline): Dubai's shoreline every year since 1984 and the land
-  each island added.
-- [dubai-area-names](https://github.com/taza-ae/dubai-area-names): Dubai area names in English and Arabic, with every
-  spelling the registers use.
-- [dubai-growth](https://github.com/taza-ae/dubai-growth): residents and building permits for every community.
-- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline.
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae).
+- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the
+  land each island added
+- [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
+  from satellite data
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
+  and Arabic, sent to one id
+- [Small live maps of Dubai](https://github.com/taza-ae/taza-demos): Makani finder, the coastline through time and
+  the metro as it grew
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On taza.ae: what homes sell and rent for on [Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/),
 [Dubai Islands](https://taza.ae/dubai/dubai-islands/), [Bluewaters Island](https://taza.ae/dubai/bluewaters-island/)
