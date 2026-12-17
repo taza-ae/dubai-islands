@@ -4,6 +4,8 @@
 
 # Dubai's islands, measured from space
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319046.svg)](https://doi.org/10.5281/zenodo.25319046)
+
 Every man-made island and reclaimed shore of Dubai as open data: when it rose from the sea, how big it is, its names
 through time, and its outline, measured by us from Landsat and Sentinel-2 satellite pictures.
 
@@ -150,6 +152,7 @@ the water between the islands.
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25319046) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-islands) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-islands)
 
@@ -171,6 +174,7 @@ credits below:
   title        = {Dubai islands: every reclaimed island and shore of Dubai, when it rose, how big it is, its names and its outline},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-islands}},
+  doi          = {10.5281/zenodo.25319046},
   note         = {Version 1.0.1. Landsat imagery courtesy of the U.S. Geological Survey; contains modified Copernicus Sentinel data 2017-2026}
 }
 ```
