@@ -68,7 +68,7 @@ what the stated figure counts that ours does not, or the other way round:
 
 dubai-coastline gives about 80 km² of land added since 1984 (Landsat, 2026). That is the net change over its whole
 study box: about 83 km² gained minus about 3 km² turned to water, mostly by the Dubai Water Canal. The 16 outlines
-hold about 66 km² of the gain on Landsat (61 km² on Sentinel-2). The rest is about 14 km² outside the project zones
+hold about 67 km² of the gain on Landsat (61 km² on Sentinel-2). The rest is about 14 km² outside the project zones
 (beach that widened along the old shore, about 6 km², and smaller works not in this table) and about 3 km² inside the
 zones that the filters of section 2 drop. Sentinel-2 splits the same way: 68 km² net, 73 km² gained, 61 km² in the
 outlines.
