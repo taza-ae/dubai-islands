@@ -71,7 +71,7 @@ study box: about 83 km² gained minus about 3 km² turned to water, mostly by th
 hold about 67 km² of the gain on Landsat (61 km² on Sentinel-2). The rest is about 14 km² outside the project zones
 (beach that widened along the old shore, about 6 km², and smaller works not in this table) and about 3 km² inside the
 zones that the filters of section 2 drop. Sentinel-2 splits the same way: 68 km² net, 73 km² gained, 61 km² in the
-outlines.
+outlines. Each part is rounded on its own.
 
 ## 4. When each area rose from the sea
 
