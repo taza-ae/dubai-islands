@@ -55,7 +55,7 @@ Jumeirah with the water inside its crescent covers about 19 km², The World abou
 Dhabi border to Sharjah's, minus about 3 km² that became water (mostly the Dubai Water Canal). Of the about 83 km²
 gained, about 67 km² is inside the 16 outlines here; about 14 km² lies outside them (beaches widened along the old shore and
 smaller works this table does not name, the largest near the Abu Dhabi border and on the Deira shore), and about 3 km²
-is beach and scraps inside the project zones that our outlines leave out. On Sentinel-2 the same split is 68 km² net,
+is beach and scraps inside the project zones that our outlines leave out (each part is rounded). On Sentinel-2 the same split is 68 km² net,
 61 km² in the outlines.
 
 <p align="center">
