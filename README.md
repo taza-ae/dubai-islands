@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.png" alt="Dubai's islands from the sea: every reclaimed island and shore of Dubai measured from satellite pictures. By Taza." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme-cover"><img src="img/cover.png" alt="Dubai's islands from the sea: every reclaimed island and shore of Dubai measured from satellite pictures. By Taza." width="100%"></a>
 </p>
 
 # Dubai's islands, measured from space
@@ -14,7 +14,7 @@ the 16 reclaimed areas in this table added about 61 km² of dry ground to the co
 Taza's own measurement). How many "islands" that makes depends on what you call an island, so the
 [count is given under each definition](#how-many-islands) instead of as one number.
 
-**[Open the map of Dubai homes](https://taza.ae/)** · [Table](data/islands.csv) · [Outlines](data/outlines-2026.geojson) ·
+**[Open the map of Dubai homes](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme)** · [Table](data/islands.csv) · [Outlines](data/outlines-2026.geojson) ·
 [Sources](data/sources.csv) · [Counts](data/counts.csv) · [Live demo](https://taza-ae.github.io/dubai-islands/) ·
 [Method](METHOD.md) · [Facts](FACTS.md) · [How to credit](#how-to-credit)
 
@@ -228,11 +228,11 @@ reviewed or endorsed this work. Developers are named only as public history.
   and Arabic, sent to one id
 - [Small live maps of Dubai](https://github.com/taza-ae/taza-demos): Makani finder, the coastline through time and
   the metro as it grew
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On taza.ae: what homes sell and rent for on [Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/),
-[Dubai Islands](https://taza.ae/dubai/dubai-islands/), [Bluewaters Island](https://taza.ae/dubai/bluewaters-island/)
-and [The World](https://taza.ae/dubai/the-world/), and in [every area of Dubai](https://taza.ae/dubai/).
+On taza.ae: what homes sell and rent for on [Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme),
+[Dubai Islands](https://taza.ae/dubai/dubai-islands/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme), [Bluewaters Island](https://taza.ae/dubai/bluewaters-island/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme)
+and [The World](https://taza.ae/dubai/the-world/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme), and in [every area of Dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme).
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 [https://taza.ae/](https://taza.ae/)
