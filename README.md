@@ -101,7 +101,7 @@ limits. Counted on the Dubai coast in 2026 from Sentinel-2 at 10 m ([`data/count
   bridge or causeway joins them to the shore. Under the second they are.
 - The World was designed as about 300 islands; its developer now lists 260. From space we see 181 separate pieces of
   at least 1 ha, because some islands were joined into larger ones and some small ones read as one piece at 10 m.
-- At 30 m (Landsat) the counts are lower (184 at ≥ 1 ha in 2026) because narrow channels fill in.
+- At 30 m (Landsat) most counts are lower (184 at ≥ 1 ha in 2026) because narrow channels fill in.
 - The old city between the Creek and the Dubai Water Canal is sometimes called an island in the press. It is not
   counted here: bridges and the Creek's inner end join it to the rest of the city in every picture.
 
