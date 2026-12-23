@@ -138,7 +138,7 @@ with the water inside its crescent. Nakheel gives 560 hectares; the dredging shi
 hectares of new land.
 
 **How many islands does The World have?** It was designed as about 300; its developer now lists 260. Seen from space in
-2026 there are 181 separate pieces of land of at least 1 ha, with about 6.9 km² of dry land among about 47 km² of water.
+2026 there are 181 separate pieces of land of at least 1 ha, with about 6.9 km² of dry land spread over about 47 km² of sea.
 
 **Are Dubai Islands and Deira Islands the same place?** Yes. The project began as Palm Deira (land first seen from space
 in 2006), was renamed Deira Islands, and became Dubai Islands on 22 August 2022.
