@@ -4,7 +4,7 @@
 > through time and its 2026 outline, measured by Taza (https://taza.ae) from Landsat (USGS) and Sentinel-2 (Copernicus)
 > satellite pictures. Sixteen areas: Palm Jumeirah, Palm Jebel Ali, The World, Dubai Islands (formerly Deira Islands
 > and Palm Deira), Bluewaters Island, Dubai Harbour and Emaar Beachfront, Jumeirah Bay Island, Pearl Jumeirah, La Mer,
-> Port de La Mer, Burj Al Arab's island, Marsa Al Arab, Naia Island, an unnamed sand island, Port Rashid and Dubai
+> Port de La Mer, Burj Al Arab's island, Marsa Al Arab, Naïa Island, an unnamed sand island, Port Rashid and Dubai
 > Maritime City, and Jebel Ali Port.
 
 Credit line: Source: Taza (https://taza.ae), dubai-islands. Please link to https://taza.ae when you use or quote it.
