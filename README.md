@@ -222,10 +222,10 @@ reviewed or endorsed this work. Developers are named only as public history.
 
 - [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the
   land each island added
+- [The coast Dubai built](https://github.com/taza-ae/dubai-reclaimed-story): a scroll story of the shore changing
+  since 1984, with charts and a film to reuse
 - [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
   from satellite data
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
-  and Arabic, sent to one id
 - [Small live maps of Dubai](https://github.com/taza-ae/taza-demos): Makani finder, the coastline through time and
   the metro as it grew
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
