@@ -107,4 +107,5 @@ def test_taza_links_and_company_sentence():
     for r in ISL:
         assert not r["taza_page"] or r["taza_page"].startswith("https://taza.ae/dubai/")
     readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
-    assert "Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city." in readme
+    assert readme.count("## About Taza") == 1
+    assert "https://taza.ae/about/" in readme

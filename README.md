@@ -218,6 +218,12 @@ reviewed or endorsed this work. Developers are named only as public history.
 61 كيلومترًا مربعًا من اليابسة إلى الساحل منذ عام 1984. مساحة اليابسة في نخلة جميرا 7.8 كيلومتر مربع تقريبًا، وجزر دبي
 هي نفسها جزر ديرة سابقًا. *(ترجمة آلية لم يراجعها بعد متحدث أصلي باللغة العربية.)*
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=about)**
+
 ## More open data from Taza
 
 - [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the
@@ -233,6 +239,3 @@ reviewed or endorsed this work. Developers are named only as public history.
 On taza.ae: what homes sell and rent for on [Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme),
 [Dubai Islands](https://taza.ae/dubai/dubai-islands/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme), [Bluewaters Island](https://taza.ae/dubai/bluewaters-island/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme)
 and [The World](https://taza.ae/dubai/the-world/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme), and in [every area of Dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-islands&utm_content=readme).
-
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
-[https://taza.ae/](https://taza.ae/)
